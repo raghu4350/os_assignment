@@ -2,9 +2,9 @@ assignment:
   id: 2
   title: "System Boot, Logging & Process Lifecycle Simulation"
   student:
-    name: "Aman Kumar Singh"
+    name: "Raghuveer Singh"
     program: "B.Tech CSE (Data Science)"
-    enrollment_no: "2301420040"
+    enrollment_no: "2301420038
 
   description: "Simulates OS boot sequence, background processes, and event logging."
 

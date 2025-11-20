@@ -2,9 +2,9 @@ assignment:
   id: 1
   title: "Process Creation and Basic OS Concepts"
   student:
-    name: "Aman Kumar Singh"
+    name: "Raghuveer Singh"
     program: "B.Tech CSE (Data Science)"
-    enrollment_no: "2301420040"
+    enrollment_no: "2301420038"
 
   description: "This assignment contains tasks related to process creation, IPC, scheduling basics, and OS behavior simulation."
 
